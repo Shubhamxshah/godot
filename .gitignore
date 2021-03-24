@@ -345,7 +345,6 @@ platform/windows/godot_res.res
 
 # Visual Studio 2017 and Visual Studio Code workspace folder
 /.vs
-/.vscode
 
 # Visual Studio Code workspace file
 *.code-workspace
@@ -368,3 +367,4 @@ compile_commands.json
 # https://clangd.llvm.org/ cache folder
 .clangd/
 .cache/
+config.bat
